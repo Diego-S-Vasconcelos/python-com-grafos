@@ -7,6 +7,10 @@ serão definidos conforme as especificações do projeto.
 
 - Python >= 3.12
 
+## Notebook
+
+[Definicao da ontologia (Markdown)](notebooks/00_definicao_ontologia.md) - renderizacao estatica que preserva as celulas e suas saidas.
+
 ## Execucao
 
 ```bash
